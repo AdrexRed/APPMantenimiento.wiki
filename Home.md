@@ -1,27 +1,9 @@
-#### Planeacion
-* [Contrato](contrato_aplicacion)
-* [Acta de inicio](Acta_de_inicio)
-* [Presentar calendario](Presentar_Calendario)
-#### Análisis
-* [Lista de requerimientos](Lista_de_requerimientos)
-* [Firma de acta de requerimientos](Firma_de_requerimientos)
-* [Casos de uso](entrega_casos_de_uso)
-* [Diagrama Casos de uso](diagrama_casos_de_uso)
-#### Diseño
-* [Diseño de Actividad](Entrega_diagrama_de_actividad)
-* [Diagrama de concepto](Entrega_diagrama_de_concepto)
-* [Diagrama de clases](Entrega_diagrama_de_clases)
-* [Diseño de bases de datos](Entrega_diagrama_bases_de_datos)
-* [Prototipo no funcional](Entrega_Mackup)
-#### Desarrollo
-* [Inicio de codificacion](Codificacion_del_codigo)
-* [sprint uno](Primer_sprint)
-* [sprint dos](Segundo_sprint)
-* [sprint tres](Tercer_sprint)
-* [sprint cuatro](Cuarto_sprint)
-* [sprint cinco](Quinto_sprint)
-#### Implementación
-* [Plan de pruebas](Plan_de_desarrollo_de_pruebas)
-* [Implementacion de las pruebas](Implementancion_del_plan_de_pruebas)
-* [entrega manual de usuari](Manual_de_usuario)
-* [Entrega producto terminado](Entrega_final)
+Una compañía cuenta con su departamento de tecnología quienes se encargan de realizar el mantenimiento de los equipos de cómputo, tanto de software como de hardware. En la actualidad la persona que quiera realizar una solicitud a ese departamento debe llamar a una extensión y plantear su problema. La llamada muchas veces no es atendida a tiempo y existe mucho inconformismo de los servicios que ofrece este departamento. Para darle una solución se plantea la posibilidad de desarrollar un sistema de información que gestione los datos y lleve el control adecuado de cada uno de los casos.
+
+Es importante que al realizar el sistema usted tenga en cuenta las siguientes inquietudes que siempre se plantean:
+
+¿Cuánto tiempo se están tardando en solucionar un problema? ¿La satisfacción de la persona que solicita el arreglo es satisfactoria? ¿Cuántas solicitudes se atienden en un periodo y de que tipo? ¿Cuántas solicitudes llegan en un periodo y que solicitudes no se atendieron? ¿La configuración de los equipos que requieren de un arreglo? ¿Qué departamento hace la mayor cantidad de solicitudes? ¿Clasificación de los usuarios que más han solicitado arreglo?
+
+| Desarrollador | Clientes |
+| --- | --- |
+| Andres Camilo Machuca |Diego Fernando Alvarez|
