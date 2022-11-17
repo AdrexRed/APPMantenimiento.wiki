@@ -2,7 +2,7 @@
 
 | Campo | Información |
 | --- | --- |
-| Código | CU08 |
+| Código | CU13 |
 | Nombre | Atender Solicitudes  |
 | Actor | Coordinador |
 | Descripción | El Coordinador deberá dirigirse a la barra superior izquierda donde encontrara la parte " mis solicitudes asignadas" al darle clic ahí encontrar las solicitudes que estén asignadas a el  |
