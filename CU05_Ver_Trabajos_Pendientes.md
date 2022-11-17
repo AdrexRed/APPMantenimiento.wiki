@@ -2,7 +2,7 @@
 
 | Campo | Información |
 | --- | --- |
-| Código | CU06 |
+| Código | CU05 |
 | Nombre | Ver trabajos pendientes |
 | Actor | Usuario|
 | Descripción | El usuario se dirigirá a la parte superior izquierda de la barra de herramientas donde encontrara la opción de mis solicitudes, en este apartado podrá visualizar cuáles están pendiente por realizar |
