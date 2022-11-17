@@ -2,7 +2,7 @@
 
 | Campo | Información |
 | --- | --- |
-| Código | CU012 |
+| Código | CU011 |
 | Nombre | Ver todos los trabajos |
 | Actor | coordinador|
 | Descripción | El coordinador se dirigirá a la parte superior izquierda de la barra de herramientas donde encontrara la opción de Requieren arreglo, en este apartado podrá visualizar las solicitudes que requieran un procedimiento especial |
