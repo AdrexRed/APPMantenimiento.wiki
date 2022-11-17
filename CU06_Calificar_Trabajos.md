@@ -2,7 +2,7 @@
 
 | Campo | Información |
 | --- | --- |
-| Código | CU07 |
+| Código | CU06 |
 | Nombre | Calificar trabajos |
 | Actor | Usuario|
 | Descripción | El usuario se dirigirá a la parte superior izquierda de la barra de herramientas donde encontrara la opción de "pendientes por calificar", en este apartado podrá visualizar cuáles solicitudes estan pendientes por calificar |
