@@ -3,7 +3,7 @@
 | código | Nombre corto | Prioridad |
 | [CU01](CU01_Crear_Rol) | Crear Rol |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
 | [CU02](CU02_Ingresar_Sistema) | Ingresar al sistema | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-| [CU03](CU04_Cerrar_Sesion) | Cerrar sesión | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
+| [CU03](CU03_Cerrar_Sesion) | Cerrar sesión | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
 |Caso de uso Usuario|
 | código | Nombre corto | Prioridad |
 | [CU04](CU05_Solicitar_Trabajo) | Solicitar trabajo| <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
