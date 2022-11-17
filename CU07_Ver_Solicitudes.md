@@ -2,7 +2,7 @@
 
 | Campo | Información |
 | --- | --- |
-| Código | CU08 |
+| Código | CU07 |
 | Nombre | Ver Solicitudes  |
 | Actor | Tecnico |
 | Descripción | El tecnico deberá dirigirse a la barra superior izquierda donde encontrara la parte " mis solicitudes asignadas" al darle clic ahí encontrar las solicitudes que estén asignadas a el  |
