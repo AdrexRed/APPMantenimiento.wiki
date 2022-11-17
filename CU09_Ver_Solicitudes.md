@@ -2,7 +2,7 @@
 
 | Campo | Información |
 | --- | --- |
-| Código | CU010 |
+| Código | CU09 |
 | Nombre | Ver todos los trabajos |
 | Actor | coordinador|
 | Descripción | El coordinador se dirigirá a la parte superior izquierda de la barra de herramientas donde encontrara la opción de todas las solicitudes, en este apartado podrá visualizar todas las solicitudes creadas hasta el momento |
