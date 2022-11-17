@@ -19,7 +19,7 @@
 
 | Actor | Sistema |
 | --- | --- |
-|1. Ir al apartado "Requieren arreglo"|| 2. Mostrará todas las solicitudes y su estado||
+|1. Ir al apartado "Requieren arreglo"| 2. Mostrará todas las solicitudes y su estado||
 
 
 ## Flujo alterno
