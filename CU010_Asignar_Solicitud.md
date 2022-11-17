@@ -2,7 +2,7 @@
 
 | Campo | Información |
 | --- | --- |
-| Código | CU011 |
+| Código | CU010|
 | Nombre | Asignar Solicitud  |
 | Actor | Profesor |
 | Descripción | El coordinador debe dirigirse en la parte superior izquierda al apartado " pendientes por asignar" ahí podrá ver todas las solicitudes pendientes, debe seleccionar un técnico y asignarle día solicitud con el botón asignar |
