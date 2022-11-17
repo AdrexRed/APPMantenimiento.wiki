@@ -2,7 +2,7 @@
 
 | Campo | Información |
 | --- | --- |
-| Código | CU04 |
+| Código | CU03 |
 | Nombre | Cerrar sesión  |
 | Actor | usuario |
 | Descripción | El usuario (Usuario, Técnico, Coordinador) Debe dirigirse al apartado "cerrar sesión" una vez ahí debe darle clic al botón cerrar sesión y su perfil se desconectará y lo redireccionará la página de inicio   |
