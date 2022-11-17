@@ -2,7 +2,7 @@
 
 | Campo | Información |
 | --- | --- |
-| Código | CU09 |
+| Código | CU08 |
 | Nombre | Ver Solicitudes  |
 | Actor | Tecnico |
 | Descripción | El tecnico deberá dirigirse a la barra superior izquierda donde encontrara la parte " mis solicitudes asignadas" al darle clic ahí encontrar las solicitudes que estén asignadas a el, desde ahi podrá modificar las solicitudes para cambiar su estado a esperando o cerrado y dejar un pequeño resumen de su mantenimiento
