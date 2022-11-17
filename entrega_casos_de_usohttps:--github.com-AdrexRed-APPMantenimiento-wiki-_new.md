@@ -1,0 +1,22 @@
+| Caso de uso Usuario |||
+| --- | --- | --- |
+| código | Nombre corto | Prioridad |
+| [CU01](CU01_Crear_Rol) | Crear Rol |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
+| [CU02](CU02_Ingresar_Sistema) | Ingresar al sistema | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
+| [CU03](CU03_Cerrar_Sesion) | Cerrar sesión | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
+|Caso de uso Usuario|
+| código | Nombre corto | Prioridad |
+| [CU04](CU04_Solicitar_Trabajo) | Solicitar trabajo| <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
+| [CU05](CU05_Ver_Trabajos_Pendientes) | Ver trabajos pendientes | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
+| [CU06](CU06_Calificar_Trabajos) | Calificar trabajos | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
+|Caso de uso Técnico|
+| código | Nombre corto | Prioridad |
+| [CU07](CU07_Ver_Solicitudes) | Ver solicitudes asignadas | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
+| [CU08](CU08_Modificar_Solicitudes) | Modificar Solicitudes | <ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
+|Caso de uso Coordinador|
+| [CU09](CU09_Ver_Solicitudes) | Ver todas las solicitudes |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
+| [CU010](CU010_Asignar_Solicitud) | Asignar tarea |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
+| [CU011](CU011_Arreglos_Especiales) | Requieren arreglos especiales |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
+| [CU012](CU012_Filtrar_Solicitudes) | Filtrar solicitudes|<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
+| [CU013](CU013_Atender_Solicitudes) | Atender Solicitudes |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
+                  
