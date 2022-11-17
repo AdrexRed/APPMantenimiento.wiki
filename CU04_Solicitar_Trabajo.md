@@ -2,7 +2,7 @@
 
 | Campo | Información |
 | --- | --- |
-| Código | CU05 |
+| Código | CU04 |
 | Nombre | Solicitar Trabajo  |
 | Actor | Usuario |
 | Descripción | El usuario se dirigirá a la parte superior izquierda de la barra de herramientas donde encontrara la opción"solicitar trabajo", ahí se desplegara un cuadro en le cuál podrá colocar una pequeña descripción del problema, seleccionar que tipo de soporte necesita y a qué dispositivos posteriores a diligenciar la información le dará enviar|
