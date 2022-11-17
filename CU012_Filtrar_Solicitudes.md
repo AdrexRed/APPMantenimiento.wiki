@@ -2,7 +2,7 @@
 
 | Campo | Información |
 | --- | --- |
-| Código | CU013 |
+| Código | CU012 |
 | Nombre | Filtrar Solicitudes  |
 | Actor | Coordinador |
 | Descripción | El coordinador deberá dirigirse a la barra superior izquierda donde encontrara la parte " Rangos" al darle clic ahí encontrar las que puede filtar solicitudes asignadas y recibidas en un rango de fechas, debe seleccionar fecha de inicio y de fin y darle clic en el botón consultar |
