@@ -17,7 +17,7 @@
 |Caso de uso Coordinador|
 | [CU010](CU010_Ver_Solicitudes) | Ver todas las solicitudes |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
 | [CU011](CU011_Asignar_Solicitud) | Asignar tarea |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-| [CU010](CU012_Arreglos_Especiales) | Requieren arreglos especiales |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-| [CU011](CU013_Filtrar_Solicitudes) | Filtrar solicitudes|<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
-| [CU012](CU014_Atender_Solicitudes) | Atender Solicitudes |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
+| [CU012](CU012_Arreglos_Especiales) | Requieren arreglos especiales |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
+| [CU013](CU013_Filtrar_Solicitudes) | Filtrar solicitudes|<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
+| [CU014](CU014_Atender_Solicitudes) | Atender Solicitudes |<ul><li>[x] Alto</li><li>[ ] Medio</li><li>[ ] Bajo</li></ul>
                   
